@@ -10,6 +10,8 @@ This wiki page shows how to build re3 on various Linux distros. Tested on x86, x
 * libsndfile1-dev (Caution: install this before libmpg123-dev, optional)
 * libmpg123-dev
 
+`sudo apt install libopenal-dev libglew-dev libglfw3-dev libsndfile1-dev libmpg123-dev` on Ubuntu >= 22.04
+
 And compilers set up, i.e. for Ubuntu you should install `build-essential`.
 
 ## Steps
